@@ -1,0 +1,9 @@
+{
+  "name": "raiz-donaciones",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "src/index.ts",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^17.5.0"
+  }
+}
